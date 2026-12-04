@@ -11,6 +11,7 @@
 <br>
 <img alt="css" src="https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white">
 
+[![vinicius GitHub stats](https://github-stats-extended.vercel.app/api?username=viniciusmoreiradasilva)](https://github.com/stats-organization/github-stats-extended)
 
 
 
